@@ -56,4 +56,3 @@ To celebrate the day and everyone who contributes, I’ve printed some stickers.
 I’ll maintain a list of all the posts on the [Design History Day website](https://design-history-day.x-govuk.org). If you don’t work on Fridays, you can either publish your post on Thursday 17 December or queue it up to publish on Friday.
 
 I can’t wait to read what everyone shares. Happy writing!
-
