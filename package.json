@@ -29,7 +29,7 @@
   },
   "devDependencies": {
     "@x-govuk/eslint-config": "^0.0.3",
-    "prettier": "^3.9.9"
+    "prettier": "^3.10.1"
   },
   "engines": {
     "node": ">=26"
